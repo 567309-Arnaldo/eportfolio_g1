@@ -9,7 +9,7 @@ class CicloFormativo extends Model
     protected $table = 'ciclos_formativos';
 
     protected $fillable = [
-        'nombre_profesional_id',
+        'familia_profesional_id',
         'nombre',
         'codigo',
         'grado',

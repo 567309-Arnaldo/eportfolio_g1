@@ -9,7 +9,7 @@ class Tarea extends Model
     protected $fillable = [
         'fecha_apertura',
         'fecha_cierre',
-        'archivo',
+        'activo',
         'observaciones',
     ];
     protected function casts(): array
